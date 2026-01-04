@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>遊戲選單</title>
+  <link rel="stylesheet" href="menu.css" />
+</head>
+<body>
+  <main class="menu">
+    <button class="icon-btn back" type="button" aria-label="返回" title="返回" onclick="history.back()">
+      <span class="chev"></span>
+      <span class="chev"></span>
+    </button>
+
+    <section class="grid" aria-label="遊戲選單">
+      <a class="card c-whack" href="./whack/index.html" aria-label="打地鼠滿天星">
+        <div class="card-inner">
+          <div class="card-title">WHACK<br/>A MOLE</div>
+          <div class="card-sub">打地鼠滿天星</div>
+        </div>
+      </a>
+
+      <a class="card c-snake" href="./snake/index.html" aria-label="貪吃蛇">
+        <div class="card-inner">
+          <div class="card-title">SNAKE</div>
+          <div class="card-sub">貪吃蛇</div>
+        </div>
+      </a>
+
+      <div class="card c-coming" aria-disabled="true">
+        <div class="ribbon">新關卡</div>
+        <div class="card-inner">
+          <div class="card-title">BUNNY<br/>HOP</div>
+          <div class="card-sub">即將推出</div>
+        </div>
+      </div>
+
+      <div class="card c-coming2" aria-disabled="true">
+        <div class="card-inner">
+          <div class="card-title">HIGH<br/>KICKS</div>
+          <div class="card-sub">即將推出</div>
+        </div>
+      </div>
+
+      <div class="card c-coming3" aria-disabled="true">
+        <div class="card-inner">
+          <div class="card-title">REACTION</div>
+          <div class="card-sub">即將推出</div>
+        </div>
+      </div>
+
+      <div class="card c-coming4" aria-disabled="true">
+        <div class="card-inner">
+          <div class="card-title">FIT PALS</div>
+          <div class="card-sub">即將推出</div>
+        </div>
+      </div>
+
+      <div class="card c-coming5" aria-disabled="true">
+        <div class="card-inner">
+          <div class="card-title">BOX<br/>ATTACK</div>
+          <div class="card-sub">即將推出</div>
+        </div>
+      </div>
+
+      <div class="card c-coming6" aria-disabled="true">
+        <div class="card-inner">
+          <div class="card-title">LASER<br/>DODGE</div>
+          <div class="card-sub">即將推出</div>
+        </div>
+      </div>
+
+      <div class="card c-coming7" aria-disabled="true">
+        <div class="card-inner">
+          <div class="card-title">SPACE<br/>PONG</div>
+          <div class="card-sub">即將推出</div>
+        </div>
+      </div>
+    </section>
+
+    <button class="icon-btn info" type="button" aria-label="資訊" title="資訊" id="infoBtn">
+      i
+    </button>
+
+    <dialog id="infoDialog" class="dialog">
+      <h2>網站說明</h2>
+      <p>這是起始選單頁。點選卡片即可進入遊戲。</p>
+      <ul>
+        <li><b>打地鼠滿天星</b>：<code>/whack/index.html</code></li>
+        <li><b>貪吃蛇</b>：<code>/snake/index.html</code></li>
+      </ul>
+      <form method="dialog">
+        <button class="btn">關閉</button>
+      </form>
+    </dialog>
+
+  </main>
+
+  <script>
+    const btn = document.getElementById('infoBtn');
+    const dlg = document.getElementById('infoDialog');
+    btn.addEventListener('click', () => {
+      if (typeof dlg.showModal === 'function') dlg.showModal();
+      else alert('這是起始選單頁。點選卡片即可進入遊戲。');
+    });
+  </script>
+</body>
+</html>
